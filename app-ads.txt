@@ -1,6 +1,9 @@
 # Google AdMob
 google.com, pub-5832608908798473, DIRECT, f08c47fec0942fa0
 
+# PubMatic
+pubmatic.com, 159856, DIRECT, 5d62403b186f2ace
+
 # InMobi (exhaustive sellers list, 1 Kasim 2026)
 inmobi.com, 273ba2b4a4484bc0a98ff6818100fe71, DIRECT, 83e75a7ae333ca9d
 mintegral.com, 10003, RESELLER
